@@ -1,16 +1,69 @@
-# React + Vite
+# 🎮 Hangman Game – React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A classic Hangman word-guessing game built with React. Players must guess the hidden word by selecting letters before running 
+out of attempts.
 
-Currently, two official plugins are available:
+🌐 **Live Demo:** [Play Hangman](https://dayvip369.github.io/ahorcado_react/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- Interactive Hangman gameplay.
+- Random word selection.
+- Visual representation of incorrect guesses.
+- Used letters are disabled after selection.
+- Win and lose game states.
+- Restart game functionality.
+- Responsive user interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies
 
-## Expanding the ESLint configuration
+- **Frontend:** React 19, JavaScript.
+- **Styling:** Tailwind CSS 4.
+- **Build Tool:** Vite.
+- **Deployment:** GitHub Pages.
+- **Version Control:** Git & GitHub.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Screenshots
+
+<img width="1366" height="621" alt="imagen" src="https://github.com/user-attachments/assets/319447bd-35aa-4eb0-a928-f89d19190d30" />
+
+<img width="1366" height="621" alt="imagen" src="https://github.com/user-attachments/assets/39d37aa4-8f0b-4f3d-be88-a6eb030cf395" />
+
+<img width="1366" height="621" alt="imagen" src="https://github.com/user-attachments/assets/e49a9606-1099-4e2b-9320-55d077e40fb2" />
+
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/dayvip369/ahorcado_react.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd ahorcado_react
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 🌍 Live Demo
+
+[Play Hangman Game](https://dayvip369.github.io/ahorcado_react/)
+
+## 👨‍💻 Author
+
+**David Antonio Campos Flores**
+
+- GitHub: [@dayvip369](https://github.com/dayvip369)
